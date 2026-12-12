@@ -1,0 +1,39 @@
+# Image sources (Unsplash License)
+
+- Scarlet Coast Evening Gown: https://images.unsplash.com/photo-1783881210991-fe3c3c5759cd
+- Ruby Party Dress: https://images.unsplash.com/photo-1678801868819-4e17d4ea7cde
+- Meadow Flow Maxi: https://images.unsplash.com/photo-1774437315316-6ee026fff0f2
+- Polka Blue Midi: https://images.unsplash.com/photo-1617383619176-593fe8bfcde4
+- Seaside Summer Dress: https://images.unsplash.com/photo-1496747611176-843222e1e57c
+- Noir Formal Dress: https://images.unsplash.com/photo-1568251188392-ae32f898cb3b
+- Ivory Button-Up Day Dress: https://images.unsplash.com/photo-1532675432006-329c6fed7045
+- Crimson Grand Gown: https://images.unsplash.com/photo-1586693231040-e89840e7d805
+- Garden Floral Sundress: https://images.unsplash.com/photo-1762154057377-cc9d3dd6900c
+- Apricot Cocktail Dress: https://images.unsplash.com/photo-1683660107856-cdad7a562d12
+- Bloom High Heel: https://images.unsplash.com/photo-1543163521-1bf539c55dd2
+- Silver Stiletto: https://images.unsplash.com/photo-1574791418059-2e8d961ab4fb
+- Dove Block Heel: https://images.unsplash.com/photo-1590099033615-be195f8d575c
+- Velvet Platform Heel: https://images.unsplash.com/photo-1770419252709-322eb8d259b4
+- Scarlet Pump: https://images.unsplash.com/photo-1611233299310-f6276ff55307
+- Rose Peep Toe Sandal: https://images.unsplash.com/photo-1630407332126-70ebb700976b
+- Noir Flat Sandal: https://images.unsplash.com/photo-1596523027665-9da35ced2388
+- Cloud White Sneaker: https://images.unsplash.com/photo-1784323921011-2379eafda3c2
+- Chestnut Leather Boot: https://images.unsplash.com/photo-1610398752800-146f269dfcc8
+- Ivory Bridal Pump: https://images.unsplash.com/photo-1535043934128-cf0b28d52f95
+- Dove Signature Satchel: https://images.unsplash.com/photo-1605733513597-a8f8341084e6
+- Midnight Shoulder Bag: https://images.unsplash.com/photo-1614179689702-355944cd0918
+- Caramel Crossbody: https://images.unsplash.com/photo-1600857062241-98e5dba7f214
+- Linen Day Tote: https://images.unsplash.com/photo-1544816155-12df9643f363
+- Cognac Evening Clutch: https://images.unsplash.com/photo-1598532163257-ae3c6b2524b6
+- Petite Walnut Bag: https://images.unsplash.com/photo-1590874103328-eac38a683ce7
+- Aurora Gold Earrings: https://images.unsplash.com/photo-1535632066927-ab7c9ab60908
+- Golden Drop Necklace: https://images.unsplash.com/photo-1585960622850-ed33c41d6418
+- Festive Beaded Bracelet: https://images.unsplash.com/photo-1608042314453-ae338d80c427
+- Sparkle Ring Edit: https://images.unsplash.com/photo-1762505464529-1a37df13674f
+- Regal Jewellery Set: https://images.unsplash.com/photo-1606760227091-3dd870d97f1d
+- Silver Line Necklace: https://images.unsplash.com/photo-1611652022419-a9419f74343d
+- Sovereign Watch: https://images.unsplash.com/photo-1523170335258-f5ed11844a49
+- Heritage Strap Watch: https://images.unsplash.com/photo-1542496658-e33a6d0d50f6
+- Lune Minimal Watch: https://images.unsplash.com/photo-1620625515032-6ed0c1790c75
+- Gilded Two-Tone Watch: https://images.unsplash.com/photo-1766518303334-aaa928ceed45
+- Metro Watch: https://images.unsplash.com/photo-1772736785235-19d1579acb0e

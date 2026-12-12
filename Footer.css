@@ -1,0 +1,3 @@
+footer{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:28px;padding:50px 5% 20px;background:var(--black);color:var(--cream)}
+footer a{display:block;padding:3px 0} footer a:hover{color:var(--blush)} footer input{color:var(--black);margin-bottom:8px}
+.copy{grid-column:1/-1;text-align:center;border-top:1px solid #555;padding-top:16px}

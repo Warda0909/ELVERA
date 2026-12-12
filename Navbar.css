@@ -1,0 +1,8 @@
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--pink)}
+.top{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:12px 4%;flex-wrap:wrap}
+.logo{font-size:1.8rem;letter-spacing:.18em;color:var(--teal)}
+.search{display:flex;flex:1;max-width:420px}
+.tools{display:flex;gap:18px;font-size:1.15rem} sup{font-size:.65rem;color:var(--teal);margin-left:2px}
+.menu{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 22px;padding:8px;font-size:.75rem;text-transform:uppercase}
+.menu a:hover,.menu a.active:not(.plain){color:var(--teal);text-decoration:underline}
+.burger{display:none}

@@ -1,0 +1,12 @@
+:root{--blush:#C9A96A;--cream:#FBF7EF;--pink:#F4E4DE;--teal:#1c1a17;--black:#222}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:300 15px/1.7 Poppins,sans-serif;background:var(--cream);color:var(--black);overflow-x:hidden}
+h1,h2,h3,.logo{font-family:'Playfair Display',serif;font-weight:400;line-height:1.2}
+h1{font-size:clamp(2rem,4vw,3rem)} h2{font-size:2rem;margin:24px 0;color:var(--teal)} h3{font-size:1.1rem}
+a{color:inherit;text-decoration:none} img{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit} button{cursor:pointer}
+input,select,textarea{width:100%;min-width:0;padding:10px;border:1px solid var(--blush);background:#fff}
+:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+main{animation:in .6s ease} @keyframes in{from{opacity:0}}
+section{padding:40px 5%} .center{text-align:center;margin-top:24px} .narrow{max-width:700px;margin:auto}
