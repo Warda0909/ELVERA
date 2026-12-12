@@ -1,0 +1,42 @@
+.btn{display:inline-block;padding:11px 22px;border:1px solid var(--teal);background:var(--teal);color:#fff;border-radius:30px;transition:.3s}
+.btn:hover{background:var(--black);border-color:var(--black)}
+.btn.line{background:transparent;color:var(--teal);margin-left:8px} .btn.line:hover{color:#fff;background:var(--teal)}
+.btn.light{background:#fff;border-color:#fff;color:var(--teal)}
+.icon{min-width:42px;height:42px;border:1px solid var(--pink);background:#fff;border-radius:50%}
+.text{border:0;background:none;text-decoration:underline;padding:8px}
+.loader{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:var(--cream);color:var(--teal);font:2rem 'Playfair Display',serif;letter-spacing:.3em;pointer-events:none;animation:away .5s .7s forwards} @keyframes away{to{opacity:0;visibility:hidden}}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.category{position:relative;overflow:hidden}
+.category img,.gallery img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .5s}
+.category div{position:absolute;inset:auto 0 0;padding:20px;text-align:center;color:#fff;background:linear-gradient(transparent,#000b)}
+.category h3{font-size:1.6rem;margin-bottom:10px}
+.category:hover img,.gallery figure:hover img,.photo:hover img{transform:scale(1.06)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:24px}
+.photo{position:relative;overflow:hidden} .photo img{width:100%;aspect-ratio:3/4;object-fit:cover;background:var(--pink);transition:transform .5s}
+small{color:#a3293d}
+.row{display:flex;gap:10px;align-items:center;margin-top:6px}
+.offer{background:var(--teal);color:#fff;text-align:center;padding:70px 5%} .offer h2{color:#fff} .offer p{margin-bottom:24px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px} .gallery figure{overflow:hidden;position:relative}
+figcaption{position:absolute;bottom:0;width:100%;background:#fffd;text-align:center;padding:6px;font-family:'Playfair Display',serif}
+.filters{display:flex;gap:16px;flex-wrap:wrap;margin:20px 0;padding:16px;background:var(--pink)} .filters label{flex:1;min-width:180px}
+.detail{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:start} .detail h3{margin-top:18px}
+.line-item{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--pink)} .line-item img{width:100px;height:130px;object-fit:cover}
+.stack{display:grid;gap:14px;margin:20px 0}
+.social{display:flex;gap:16px;font-size:1.3rem;margin-top:10px}
+.toast{position:fixed;bottom:20px;right:20px;left:20px;max-width:360px;margin-left:auto;z-index:20;background:var(--teal);color:#fff;padding:14px 20px;animation:in .3s}
+@media(max-width:800px){
+  .burger{display:block} .search{order:4;flex-basis:100%;max-width:none}
+  .menu{display:none;flex-direction:column;padding:10px 6%;max-height:60vh;overflow:auto;flex-wrap:nowrap} .menu.open{display:flex} .menu a{padding:8px 0}
+  .hero,.detail,.modal{grid-template-columns:1fr} .arch .inset{left:0} .gallery{grid-template-columns:repeat(2,1fr)}
+  .logo{font-size:1.35rem}
+}
+@media(max-width:480px){.grid{grid-template-columns:1fr} .btn.line{margin:10px 0 0}}
+@media(prefers-reduced-motion:reduce){.loader{display:none}
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.banner{position:relative;min-height:380px;display:grid;place-items:center;text-align:center;color:#fff}
+.banner>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.45)} .banner div{position:relative} .banner h2{color:#fff}
+.badge{position:absolute;z-index:1;top:8px;left:8px;background:#111;color:#f3e3bd;font-size:.7rem;padding:3px 10px}
+.drop summary{cursor:pointer} .drop>div{position:absolute;left:4%;right:4%;top:100%;background:#fff;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;padding:20px;max-height:60vh;overflow:auto;border-top:2px solid var(--blush);text-transform:none;font-size:.85rem} .drop p a{display:block}
+.detail>.photo img+img{margin-top:16px}
+@media(max-width:800px){.drop>div{position:static;max-height:none}}

@@ -1,0 +1,5 @@
+.hero{position:relative;min-height:85vh;display:flex;align-items:center;padding:8% 6%}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero>div{position:relative;max-width:560px;color:#fff;animation:rise 1s ease both} @keyframes rise{from{opacity:0;transform:translateY(30px)}}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#000b,#0002)} .hero>div{z-index:1}
+.hero h1{font-size:clamp(2.5rem,6vw,5rem);margin-bottom:12px} .hero .brand{letter-spacing:.4em;color:#e6cf9c} .hero .btn{margin:24px 12px 0 0}

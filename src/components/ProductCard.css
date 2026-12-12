@@ -1,0 +1,9 @@
+.card{display:flex;flex-direction:column;gap:6px;background:#fff;padding:10px 10px 16px;transition:.3s}
+.card:hover{box-shadow:0 12px 30px #1c1a171f;transform:translateY(-4px)}
+.quick{position:absolute;bottom:10px;left:15%;width:70%;padding:9px;border:0;background:#fffe}
+.stars{color:#B08D45;letter-spacing:2px}
+.price{display:flex;gap:8px;flex-wrap:wrap;align-items:baseline} .price b{font-weight:500;color:var(--teal)} .price em{font-size:.75rem;background:var(--pink);padding:0 6px}
+.sizes{display:flex;gap:4px;flex-wrap:wrap;margin:6px 0} .sizes button{min-width:34px;height:34px;border:1px solid var(--pink);background:#fff} .sizes .on{background:var(--teal);color:#fff}
+.overlay{position:fixed;inset:0;z-index:10;background:#0008;display:grid;place-items:center;padding:16px}
+.modal{position:relative;background:#fff;max-width:760px;max-height:90vh;overflow:auto;display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:20px}
+.close{position:absolute;right:8px;top:8px;z-index:1}
